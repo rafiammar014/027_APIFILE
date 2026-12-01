@@ -1,8 +1,8 @@
-<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/5fc6db6f-4060-4fda-9177-c416d1a16a9c" />A.Autentikasi (Register & Login)
+A.Autentikasi (Register & Login)
 
 1.Register Penulis
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d81cc603-6d8e-425b-acbe-1f3f82f6a064" />
-
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/5fc6db6f-4060-4fda-9177-c416d1a16a9c" />
 2.Login Penulis
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/e06fe650-b1b9-4368-a45f-ce20615f228f" />
 
