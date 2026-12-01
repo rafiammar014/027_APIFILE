@@ -68,3 +68,22 @@ async function login(req, res) {
                 message: "Email atau password salah."
             });
         }
+
+        const token = jwt.sign(
+            {
+                id: penulis.id,
+                nama: penulis.nama,
+                email: penulis.email
+            },
+            process.env.JWT_SECRET,
+            { expiresIn: process.env.JWT_EXPIRES || "1d" }
+        );
+        return res.status(200).json({
+            message: "Login berhasil.",
+            token
+        });
+    } catch (error) {
+        return res.status(500).json({ message: error.message });
+    }
+}
+module.exports = {register,login};
